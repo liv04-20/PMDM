@@ -1,0 +1,14 @@
+:root {
+  --color-fondo: #967171;
+  --color-tarjeta: #777373;
+  --color-primario: #e50914;
+  --texto-principal: #ffffff;
+  --texto-secundario: #b3b3b3;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--texto-principal);
+}
